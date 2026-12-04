@@ -40,3 +40,14 @@ where **ρ** = largest eigenvalue of recurrent weight matrix.
 | 2.5 | 1.0 | 1.0^20 = 1 | Stable |
 
 **Key:** Compute (0.4ρ)^T, then classify.
+
+
+
+
+---
+
+<img width="953" height="182" alt="image" src="https://github.com/user-attachments/assets/564121fe-7222-4703-b2b2-094cf412b2de" />
+
+
+
+<img width="768" height="486" alt="image" src="https://github.com/user-attachments/assets/b416f3ee-2cc8-479b-986d-6fba14be4750" />
