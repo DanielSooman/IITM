@@ -13,6 +13,7 @@ D: Right. Model.train() It sets Dropout and BatchNorm to training behaviour.
 
 ---
 
+<img width="948" height="639" alt="image" src="https://github.com/user-attachments/assets/3274a072-71f0-43fc-a7d3-c607cfe56c6e" />
 
 
 
