@@ -8,3 +8,34 @@ B: Wrong. Parameters keep their values and are updated by optimizer.step().
 C: Wrong. optimizer.zero_grad() clears gradients.
 
 D: Right. Model.train() It sets Dropout and BatchNorm to training behaviour.
+
+
+
+---
+
+
+
+
+### RNN Gradient Flow — Quick Revision
+
+**The Rule:**
+After T timesteps, gradient scales by:
+$$(0.4 \times \rho)^T$$
+
+where **ρ** = largest eigenvalue of recurrent weight matrix.
+
+**Three Cases:**
+- **(0.4ρ)^T > 1** → Exploding
+- **(0.4ρ)^T < 1** → Vanishing  
+- **(0.4ρ)^T ≈ 1** → Stable
+
+**Example (T=20):**
+
+| ρ | Factor | (Factor)^20 | Result |
+|---|--------|------------|--------|
+| 3.2 | 1.28 | 1.28^20 ≈ 140 | Exploding |
+| 0.95 | 0.38 | 0.38^20 ≈ 4×10^-9 | Vanishing |
+| 0.45 | 0.18 | 0.18^20 ≈ 10^-15 | Vanishing |
+| 2.5 | 1.0 | 1.0^20 = 1 | Stable |
+
+**Key:** Compute (0.4ρ)^T, then classify.
